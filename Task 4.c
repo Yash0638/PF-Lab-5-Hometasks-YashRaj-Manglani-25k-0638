@@ -11,10 +11,10 @@ int main(){
 	
 	if(username == true){
 		if(password == true){
-			
+			printf("Logged In");
 		}
 		else{
-			printf("Password is wrong!\n");
+			printf("Incorrect password!\n");
 			
 		}
 	}
@@ -23,3 +23,4 @@ int main(){
 		
 	}
 }
+
